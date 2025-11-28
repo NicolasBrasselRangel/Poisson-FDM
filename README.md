@@ -55,4 +55,4 @@ Solving this system gives the numerical approximation of $u$ on the grid.
 
 ## Implementation
 
-The MATLAB program displays the solution from time $T_S=0$ to time $T_E=1$ on a 2D grid using different colours for the values of the solution.
+The MATLAB program displays the solution from time $T_S$ to time $T_E$ on a 2D grid using different colours for the values of the solution.
